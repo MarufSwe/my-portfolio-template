@@ -1,722 +1,408 @@
-<!DOCTYPE HTML>
-<html>
-	<head>
-	<meta charset="utf-8">
-	<meta http-equiv="X-UA-Compatible" content="IE=edge">
-	<title>Maruf's Portfolio</title>
-		<link rel="icon" href="images/mine1.jpg" type="image/png">
-	<meta name="viewport" content="width=device-width, initial-scale=1">
-	<meta name="description" content="Free HTML5 Website Template by freehtml5.co" />
-	<meta name="keywords" content="free website templates, free html5, free template, free bootstrap, free website template, html5, css3, mobile first, responsive" />
-	<meta name="author" content="freehtml5.co" />
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Maksudur Rahman Maruf | Senior Software Engineer</title>
+<meta name="description" content="Senior software engineer in Dhaka with 7 years of experience in fintech, ERP, mobile apps and AI, designing and building backend systems, databases and cloud services.">
+<meta name="theme-color" content="#0f1a33">
+<link rel="canonical" href="https://maruf-portfolio.onrender.com/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://maruf-portfolio.onrender.com/">
+<meta property="og:title" content="Maksudur Rahman Maruf | Senior Software Engineer">
+<meta property="og:description" content="7 years in fintech, ERP, mobile apps and AI, designing and building complete systems.">
+<meta property="og:image" content="https://maruf-portfolio.onrender.com/assets/maruf.jpg">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap">
+<link rel="stylesheet" href="style.css">
+<script>
+  // Runs before the first paint, so the page never flashes the wrong theme.
+  {
+    const root = document.documentElement;
+    let saved = null;
+    try { saved = localStorage.getItem('theme'); } catch {}
+    root.classList.add('js');
+    root.dataset.theme = saved || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+  }
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Maksudur Rahman Maruf",
+  "jobTitle": "Senior Software Engineer",
+  "worksFor": { "@type": "Organization", "name": "Evoliq Tech" },
+  "address": { "@type": "PostalAddress", "addressLocality": "Dhaka", "addressCountry": "BD" },
+  "image": "https://maruf-portfolio.onrender.com/assets/maruf.jpg",
+  "email": "mailto:marufseng@gmail.com",
+  "url": "https://maruf-portfolio.onrender.com/",
+  "sameAs": ["https://www.linkedin.com/in/marufseng/", "https://github.com/marufswe"]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
 
-	<!-- 
-	//////////////////////////////////////////////////////
+<header class="bar">
+  <div class="wrap">
+    <a class="brand" href="#top"><img src="assets/favicon.svg" alt="" width="34" height="34">Maruf</a>
+    <nav id="nav" aria-label="Main">
+      <a href="#about">About</a>
+      <a href="#services">What I do</a>
+      <a href="#work">Work</a>
+      <a href="#experience">Experience</a>
+      <a href="#skills">Skills</a>
+      <a class="cta" href="#contact">Contact</a>
+    </nav>
+    <button class="theme" type="button" aria-label="Dark mode" aria-pressed="false">
+      <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg>
+      <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.5 1.5M17.2 17.2l1.5 1.5M5.3 18.7l1.5-1.5M17.2 6.8l1.5-1.5"/></svg>
+    </button>
+    <button class="menu" type="button" aria-expanded="false" aria-controls="nav" aria-label="Menu"><span></span><span></span></button>
+  </div>
+</header>
 
-	FREE HTML5 TEMPLATE 
-	DESIGNED & DEVELOPED by FreeHTML5.co
-		
-	Website: 		http://freehtml5.co/
-	Email: 			info@freehtml5.co
-	Twitter: 		http://twitter.com/fh5co
-	Facebook: 		https://www.facebook.com/fh5co
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap opening">
+      <div class="intro">
+        <p class="hello">Hello, I’m</p>
+        <h1>Maksudur Rahman Maruf</h1>
+        <p class="lead">A senior software engineer with 7 years in fintech, ERP, mobile apps and AI. I design and build complete systems, from the database and APIs to the cloud and the app.</p>
+        <div class="actions">
+          <a class="button" href="#work">See my work</a>
+          <a class="button line" href="assets/Maksudur_Rahman_Maruf_CV.pdf" download>Download CV</a>
+        </div>
+        <p class="social">
+          <a href="mailto:marufseng@gmail.com"><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/gmail.svg)" aria-hidden="true"></i>marufseng@gmail.com</a>
+          <a href="https://www.linkedin.com/in/marufseng/" rel="me"><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/linkedin.svg)" aria-hidden="true"></i>LinkedIn</a>
+          <a href="https://github.com/marufswe" rel="me"><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/github.svg)" aria-hidden="true"></i>GitHub</a>
+        </p>
+      </div>
+      <div class="portrait">
+        <ul class="stack" aria-hidden="true">
+          <li><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/python.svg)" aria-hidden="true"></i></li>
+          <li><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/fastapi.svg)" aria-hidden="true"></i></li>
+          <li><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/amazonwebservices.svg)" aria-hidden="true"></i></li>
+          <li><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/docker.svg)" aria-hidden="true"></i></li>
+          <li><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/django.svg)" aria-hidden="true"></i></li>
+          <li><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/vuedotjs.svg)" aria-hidden="true"></i></li>
+          <li><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/flutter.svg)" aria-hidden="true"></i></li>
+          <li><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/firebase.svg)" aria-hidden="true"></i></li>
+          <li><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/postgresql.svg)" aria-hidden="true"></i></li>
+          <li><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/clickhouse.svg)" aria-hidden="true"></i></li>
+          <li><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/openai.svg)" aria-hidden="true"></i></li>
+          <li><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/langchain.svg)" aria-hidden="true"></i></li>
+          <li><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/redis.svg)" aria-hidden="true"></i></li>
+          <li><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/rabbitmq.svg)" aria-hidden="true"></i></li>
+          <li><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/grafana.svg)" aria-hidden="true"></i></li>
+        </ul>
+        <img src="assets/maruf-cutout.webp" width="1036" height="1156" alt="Maksudur Rahman Maruf in a navy suit and tie" fetchpriority="high">
+      </div>
+    </div>
+    <dl class="numbers wrap">
+      <div><dd>7 years</dd><dt>building software</dt></div>
+      <div><dd>25,000+</dd><dt>users on an ERP I helped build</dt></div>
+      <div><dd>7 people</dd><dt>in the team I led</dt></div>
+      <div><dd>Remote</dd><dt>work with teams in Japan, Vietnam and Singapore</dt></div>
+    </dl>
+  </section>
 
-	//////////////////////////////////////////////////////
-	 -->
+  <section class="about wrap" id="about">
+    <h2>I build the app in your hand, and the part you only notice when it breaks.</h2>
+    <div class="story">
+      <p>I’m a software engineer from Dhaka, Bangladesh. For 7 years I have designed and built APIs, databases, data pipelines and cloud services. Python is my strongest language, and I pick up whatever else the product needs.</p>
+      <p>At Evoliq Tech I help design and build a large data analysis system, and help grow the team behind it. Before that I led a 7‑member team on an ERP at Esquire Technology, and spent four years at Cloud Production building for the Japanese market.</p>
+      <p>These days I work on mobile too. I built the BrainBridge app in Flutter and took it all the way to Google Play.</p>
+    </div>
+    <ul class="facts">
+      <li>
+        <svg viewBox="0 0 32 32" aria-hidden="true"><path class="hot" d="M16 29s10-8.6 10-16.4A10 10 0 0 0 6 12.6C6 20.4 16 29 16 29z"/><circle class="plain" cx="16" cy="12.8" r="3.6"/></svg>
+        <div><b>Based in Dhaka</b>Bangladesh, GMT+6</div>
+      </li>
+      <li>
+        <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M11.5 10V6.5h9V10"/><rect class="hot" x="3.5" y="10" width="25" height="17" rx="3"/><path d="M3.5 17.5h25M16 15.5v4"/></svg>
+        <div><b>Evoliq Tech</b>Senior Software Engineer</div>
+      </li>
+      <li>
+        <svg viewBox="0 0 32 32" aria-hidden="true"><circle class="hot" cx="16" cy="16" r="12.5"/><ellipse cx="16" cy="16" rx="5.5" ry="12.5"/><path d="M3.5 16h25"/></svg>
+        <div><b>Remote teams</b>Japan, Vietnam and Singapore</div>
+      </li>
+      <li>
+        <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M8 14.5v8c4 4 12 4 16 0v-8"/><path class="hot" d="M16 6L2.5 12.5 16 19l13.5-6.5z"/><path d="M29.5 12.5v8"/></svg>
+        <div><b>B.Sc. in Software Engineering</b>Daffodil International University</div>
+      </li>
+    </ul>
+  </section>
 
-  	<!-- Facebook and Twitter integration -->
-	<meta property="og:title" content=""/>
-	<meta property="og:image" content=""/>
-	<meta property="og:url" content=""/>
-	<meta property="og:site_name" content=""/>
-	<meta property="og:description" content=""/>
-	<meta name="twitter:title" content="" />
-	<meta name="twitter:image" content="" />
-	<meta name="twitter:url" content="" />
-	<meta name="twitter:card" content="" />
+  <section class="services" id="services">
+    <div class="wrap">
+      <h2>What I do</h2>
+      <ul class="four">
+        <li>
+          <svg viewBox="0 0 64 64" aria-hidden="true"><rect x="8" y="10" width="48" height="18" rx="4"/><rect class="hot" x="8" y="36" width="48" height="18" rx="4"/><path d="M17 19h.1M17 45h.1M28 19h19M28 45h19"/></svg>
+          <h3>System design and APIs</h3>
+          <p>Architecture, database design and REST APIs, with authentication and role-based access built in.</p>
+        </li>
+        <li>
+          <svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="12" cy="14" r="6"/><circle cx="12" cy="50" r="6"/><circle class="hot" cx="34" cy="32" r="8"/><circle cx="55" cy="32" r="5"/><path d="M17 18l10 9M17 46l10-9M42 32h8"/></svg>
+          <h3>Data pipelines</h3>
+          <p>Time-series data collected, cleaned and aggregated, with queries tuned for very large tables.</p>
+        </li>
+        <li>
+          <svg viewBox="0 0 64 64" aria-hidden="true"><rect x="10" y="7" width="44" height="50" rx="5"/><path d="M19 18h26M19 28h12M19 38h12"/><rect class="hot" x="37" y="27" width="9" height="21" rx="2"/><path d="M19 48h12"/></svg>
+          <h3>Finance software</h3>
+          <p>Accounting and financial reports, export and import documents, and bKash payments.</p>
+        </li>
+        <li>
+          <svg viewBox="0 0 64 64" aria-hidden="true"><rect x="17" y="5" width="30" height="54" rx="6"/><rect class="hot" x="24" y="20" width="16" height="16" rx="4"/><path d="M28 51h8"/></svg>
+          <h3>Mobile and AI</h3>
+          <p>Flutter apps taken through to the app stores, and products connected to OpenAI and LangChain.</p>
+        </li>
+      </ul>
+    </div>
+  </section>
 
-	<link href="https://fonts.googleapis.com/css?family=Space+Mono" rel="stylesheet">
-	<link href="https://fonts.googleapis.com/css?family=Kaushan+Script" rel="stylesheet">
-	
-	<!-- Animate.css -->
-	<link rel="stylesheet" href="css/animate.css">
-	<!-- Icomoon Icon Fonts-->
-	<link rel="stylesheet" href="css/icomoon.css">
-	<!-- Bootstrap  -->
-	<link rel="stylesheet" href="css/bootstrap.css">
+  <section class="work" id="work">
+    <div class="wrap">
+      <h2>Selected work</h2>
+      <div class="grid">
+        <article class="card">
+          <div class="art chain" aria-hidden="true">
+          <span><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/fastapi.svg)" aria-hidden="true"></i></span><span><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/rabbitmq.svg)" aria-hidden="true"></i></span><span><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/clickhouse.svg)" aria-hidden="true"></i></span>
+          </div>
+          <p class="at">Evoliq Tech</p>
+          <h3>Data analysis system</h3>
+          <p>A time-driven system that analyzes millions of records. I’m part of the team that designs, builds and runs it.</p>
+          <p class="tech">Python, FastAPI, PostgreSQL, ClickHouse, Redis, RabbitMQ</p>
+        </article>
 
-	<!-- Theme style  -->
-	<link rel="stylesheet" href="css/style.css">
+        <article class="card">
+          <div class="art low" aria-hidden="true">
+          <svg class="phone" viewBox="0 0 220 210">
+            <rect class="body" x="6" y="6" width="208" height="300" rx="30"/>
+            <rect class="ink" x="30" y="42" width="90" height="10" rx="5"/><rect class="ink" x="30" y="62" width="140" height="10" rx="5"/>
+            <g class="option"><rect x="30" y="94" width="160" height="42" rx="12"/><circle cx="52" cy="115" r="8"/><path d="M74 115h70"/></g>
+            <g class="option right"><rect x="30" y="148" width="160" height="42" rx="12"/><circle cx="52" cy="169" r="8"/><path d="M74 169h86"/><path class="tick" d="M48 169l3 3.5 6-7"/></g>
+          </svg>
+          </div>
+          <p class="at">Evoliq Tech</p>
+          <h3>BrainBridge mobile app</h3>
+          <p>An exam-preparation app for SSC and BCS students, with bKash payments and push notifications.</p>
+          <p class="stores">
+            <a href="https://play.google.com/store/apps/details?id=tech.evoliq.brainbridge"><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/googleplay.svg)" aria-hidden="true"></i>Google Play</a>
+            <a href="https://apps.apple.com/app/id6851027697"><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/apple.svg)" aria-hidden="true"></i>App Store</a>
+          </p>
+          <p class="tech">Flutter, Firebase Cloud Messaging, REST APIs</p>
+        </article>
 
-	<!-- Modernizr JS -->
-	<script src="js/modernizr-2.6.2.min.js"></script>
-	<!-- FOR IE9 below -->
-	<!--[if lt IE 9]>
-	<script src="js/respond.min.js"></script>
-	<![endif]-->
+        <article class="card">
+          <div class="art low ledger" aria-hidden="true">
+          <dl><div><dt>Cash</dt><dd>320,000</dd></div><div><dt>Inventory</dt><dd>180,000</dd></div><div><dt>Total</dt><dd>500,000</dd></div></dl>
+          </div>
+          <p class="at">Esquire Technology Ltd.</p>
+          <h3>E-BIT ERP finance</h3>
+          <p>The accounting module that replaced Tally, in an ERP with 25,000+ users. I led the 7‑member team.</p>
+          <p class="tech">Python, Django REST Framework, PostgreSQL</p>
+        </article>
 
-	</head>
-	<body>
-		
-	<div class="fh5co-loader"></div>
-	
-	<div id="page">	
-	<header id="fh5co-header" class="fh5co-cover js-fullheight" role="banner" style="background-image:url(images/cover_bg_3.jpg);" data-stellar-background-ratio="0.5">
-		<div class="overlay"></div>
-		<div class="container">
-			<div class="row">
-				<div class="col-md-8 col-md-offset-2 text-center">
-					<div class="display-t js-fullheight">
-						<div class="display-tc js-fullheight animate-box" data-animate-effect="fadeIn">
-<!--							<div class="profile-thumb" style="background: url(images/mine1.jpg);"></div>-->
-							<div class="profile-thumb" style="background: url(images/mine2.jpg);"></div>
-							<h1><span>Maksudur Rahman Maruf</span></h1>
-<!--							<h3><span>Web Developer / Photographer</span></h3>-->
-							<h3><span>Software Development Engineer</span></h3>
-							<p>
-								<ul class="fh5co-social-icons">
-									<li><a href="https://www.linkedin.com/in/marufseng/" target="_blank"><i class="icon-linkedin2"></i></a></li>
-									<li><a href="https://github.com/MarufSwe" target="_blank"><i class="icon-github2"></i></a></li>
-									<li><a href="https://www.instagram.com/__maruf_/" target="_blank"><i class="icon-instagram2"></i></a></li>
-<!--									<li><a href="#"><i class="icon-twitter2"></i></a></li>-->
-									<li><a href="https://www.facebook.com/profile.php?id=100015129400762" target="_blank"><i class="icon-facebook2"></i></a></li>
-									<li><a href="https://biponno.com/" target="_blank"><i class="icon-dribbble2"></i></a></li>
-								</ul>
-							</p>
-						</div>
-					</div>
-				</div>
-			</div>
-		</div>
-	</header>
+        <article class="card">
+          <div class="art low papers" aria-hidden="true">
+          <span>PI</span><span>LC</span><span>CI</span><span>DC</span>
+          </div>
+          <p class="at">Esquire Technology Ltd.</p>
+          <h3>EsqPro commercial module</h3>
+          <p>Takes each export and import deal from proforma invoice and letter of credit to commercial invoice and delivery challan.</p>
+          <p class="tech">Python, Django REST Framework, PostgreSQL</p>
+        </article>
 
-	<div id="fh5co-about" class="animate-box">
-		<div class="container">
-			<div class="row">
-				<div class="col-md-8 col-md-offset-2 text-center fh5co-heading">
-					<h2>About Me</h2>
-				</div>
-			</div>
-			<div class="row">
-				<div class="col-md-4">
-					<ul class="info">
-						<li><span class="first-block">Full Name:</span><span class="second-block">Maksudur R. Maruf</span></li>
-						<li><span class="first-block">Phone:</span><span class="second-block">+8801711187538</span></li>
-						<li><span class="first-block">Email:</span><span class="second-block">marufseng@gmail.com</span></li>
-						<li><span class="first-block">Website:</span><span class="second-block">www.biponno.com</span></li>
-						<li><span class="first-block">Address:</span><span class="second-block">Mirpur, Dhaka, Bangladesh</span></li>
-					</ul>
-				</div>
-				<div class="col-md-8">
-					<h2>Hello There!</h2>
-					<p>A seasoned software engineer with a deep passion for backend development. Over the years, I've honed my skills in crafting efficient and scalable solutions, specializing in technologies like Python, Django, and MySQL. My journey has been shaped by diverse experiences across various software companies, where I've tackled complex challenges and delivered impactful results.</p>
-					<p>My international collaboration with teams from Japan, Vietnam, and Singapore has enriched my perspective and enhanced my ability to work effectively in diverse environments.
-						Technology excites me because of its limitless potential to solve real-world problems and create impactful solutions.</p>
-					<p>
-						<ul class="fh5co-social-icons">
-<!--							<li><a href="#"><i class="icon-twitter2"></i></a></li>-->
-<!--							<li><a href="#"><i class="icon-facebook3"></i></a></li>-->
-<!--							<li><a href="#"><i class="icon-linkedin2"></i></a></li>-->
-<!--							<li><a href="#"><i class="icon-dribbble2"></i></a></li>-->
-								<li><a href="https://www.linkedin.com/in/marufseng/" target="_blank"><i class="icon-linkedin2"></i></a></li>
-								<li><a href="https://github.com/MarufSwe" target="_blank"><i class="icon-github2"></i></a></li>
-								<li><a href="https://www.instagram.com/__maruf_/" target="_blank"><i class="icon-instagram2"></i></a></li>
-<!--									<li><a href="#"><i class="icon-twitter2"></i></a></li>-->
-								<li><a href="https://www.facebook.com/profile.php?id=100015129400762" target="_blank"><i class="icon-facebook2"></i></a></li>
-								<li><a href="https://biponno.com/" target="_blank"><i class="icon-dribbble2"></i></a></li>
-						</ul>
-					</p>
-				</div>
-			</div>
-		</div>
-	</div>
+        <article class="card">
+          <div class="art tiles" aria-hidden="true">
+          <span><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/apple.svg)" aria-hidden="true"></i></span><span><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/awslambda.svg)" aria-hidden="true"></i></span><span><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/amazondynamodb.svg)" aria-hidden="true"></i></span><span><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/openai.svg)" aria-hidden="true"></i></span><span><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/langchain.svg)" aria-hidden="true"></i></span><span><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/discord.svg)" aria-hidden="true"></i></span>
+          </div>
+          <p class="at">Cloud Production Ltd.</p>
+          <h3>Savvy for Japan</h3>
+          <p>An iOS app for the Japanese market. I built its serverless APIs and Discord bot, and led its AI integration.</p>
+          <p class="tech">AWS Lambda, API Gateway, DynamoDB, OpenAI, LangChain</p>
+        </article>
 
-	<div id="fh5co-resume" class="fh5co-bg-color">
-		<div class="container">
-			<div class="row animate-box">
-				<div class="col-md-8 col-md-offset-2 text-center fh5co-heading">
-					<h2>My Resume</h2>
-				</div>
-			</div>
-			<div class="row">
-				<div class="col-md-12 col-md-offset-0">
-					<ul class="timeline">
-						<li class="timeline-heading text-center animate-box">
-							<div><h3>Work Experience</h3></div>
-						</li>
-						<li class="animate-box timeline-unverted">
-							<div class="timeline-badge"><i class="icon-suitcase"></i></div>
-							<div class="timeline-panel">
-								<div class="timeline-heading">
-									<h3 class="timeline-title">Senior Software Engineer</h3>
-<!--									<span class="company">Esquire Technology Ltd. - 2024 - Current</span>-->
-										<span class="company">
-											<a href="https://www.esquiretechnology.com/" target="_blank" rel="noopener noreferrer">
-												Esquire Technology Ltd.
-											</a> (Jan 2024 - Present)
-										</span>
+        <article class="card">
+          <div class="art modules" aria-hidden="true">
+          <span class="days"><i></i><i></i><i></i><i></i><i></i><i></i><i class="off"></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="off"></i><i></i></span><span class="bars"><i></i><i></i><i></i></span>
+          </div>
+          <p class="at">Cloud Production Ltd.</p>
+          <h3>In-house HRM system</h3>
+          <p>One place for the company to manage employee attendance, leave and projects.</p>
+          <p class="tech">Django REST Framework, Vue.js, PostgreSQL</p>
+        </article>
+      </div>
+      <div class="next">
+        <div>
+          <h3>Your project could be next</h3>
+          <p>For your company, your startup or an idea you want to try.</p>
+        </div>
+        <a class="button" href="#contact">Start a conversation</a>
+      </div>
+    </div>
+  </section>
 
-								</div>
-								<div class="timeline-body">
-									 <ul>
-										<li>Led a team of 10 in developing an ERP system with Python, Django, and PostgreSQL.</li>
-										<li>Architected and implemented ERP modules, maintaining coding standards.</li>
-										<li>Worked with CTOs and Project Managers to translate client needs into technical specs.</li>
-										<li>Conducted code reviews and guided team members to ensure code quality.</li>
-										<li>Served as Scrum Master for three agile teams, managing sprint activities.</li>
-										<li>Enhanced code quality and maintainability through best practices.</li>
-									</ul>
-								</div>
-							</div>
-						</li>
-						<li class="timeline-inverted animate-box">
-							<div class="timeline-badge"><i class="icon-suitcase"></i></div>
-							<div class="timeline-panel">
-								<div class="timeline-heading">
-									<h3 class="timeline-title">Software Engineer</h3>
-<!--									<span class="company">Company Name - 2013 - 2015</span>-->
-										<span class="company">
-												<a href="https://cloudproductionltd.com/en" target="_blank" rel="noopener noreferrer">
-													クラウドプロダクシ|Cloud Production Ltd.
-												</a> (Jan 2020 - Dec 2023)
-										</span>
-								</div>
-								<div class="timeline-body">
-									<ul>
-										<li>Worked in a 20+ member team, using Python, Django, REST, NodeJS, GraphQL, AWS, and CI/CD.</li>
-										<li>Managed small to medium projects independently, meeting deadlines and goals.</li>
-										<li>Helped in requirements analysis to align with project goals and client needs.</li>
-										<li>Led the integration of OpenAI, ChatGPT, Langchain, and Discord BOT for project enhancement.</li>
-										<li>Mentored junior developers, supporting growth and team cohesion.</li>
-									</ul>
-								</div>
-							</div>
-						</li>
-						<li class="animate-box timeline-unverted">
-							<div class="timeline-badge"><i class="icon-suitcase"></i></div>
-							<div class="timeline-panel">
-								<div class="timeline-heading">
-									<h3 class="timeline-title">SOFTWARE ENGINEER (ASSOCIATE)</h3>
-<!--									<span class="company">Company Name - 2010 - 2012</span>-->
-										<span class="company">
-												<a href="https://www.adntel.com.bd/" target="_blank" rel="noopener noreferrer">
-													ADN Telecom Limited.
-												</a> (Jul 2019 - Dec 2019)
-										</span>
-								</div>
-								<div class="timeline-body">
-									<ul>
-										<li>Spearheaded Python development projects, advancing proficiency in web development applications.</li>
-										<li>Engaged in code reviews, fostering a culture of improvement and knowledge sharing within the Development team.</li>
-									</ul>
-								</div>
-							</div>
-						</li>
+  <section class="experience" id="experience">
+    <div class="wrap">
+      <h2>Experience</h2>
+      <ol class="jobs">
+        <li>
+          <div class="head">
+            <h3>Senior Software Engineer</h3>
+            <p class="company">Evoliq Tech</p>
+            <p class="dates">Aug 2025 – Present</p>
+          </div>
+          <div class="did">
+            <ul>
+              <li>Take part in the architecture, database design and data modeling of a multi-million record data analysis system, built from scratch.</li>
+              <li>Designed its time-series data pipeline, which collects, cleans and aggregates data on a schedule.</li>
+              <li>Build its FastAPI microservices and event-driven processing with RabbitMQ and Redis.</li>
+              <li>Tune the heaviest ClickHouse queries.</li>
+              <li>Take part in interviewing engineers and growing the team.</li>
+              <li>Built the BrainBridge mobile app and owned its store releases.</li>
+            </ul>
+            <p class="with">Python, FastAPI, PostgreSQL, ClickHouse, Redis, RabbitMQ, Flutter, Firebase Cloud Messaging</p>
+          </div>
+        </li>
+        <li>
+          <div class="head">
+            <h3>Senior Software Engineer</h3>
+            <p class="company">Esquire Technology Ltd.</p>
+            <p class="dates">Jan 2024 – Jul 2025</p>
+          </div>
+          <div class="did">
+            <ul>
+              <li>Led a 7‑member team of developers and QA engineers, with code reviews and Agile delivery.</li>
+              <li>Built the ERP’s chart of accounts, vouchers and financial reports, with role-based access.</li>
+              <li>Built the commercial module of EsqPro for export and import.</li>
+            </ul>
+            <p class="with">Python, Django REST Framework, PostgreSQL</p>
+          </div>
+        </li>
+        <li>
+          <div class="head">
+            <h3>Software Engineer</h3>
+            <p class="company">Cloud Production Ltd.</p>
+            <p class="dates">Jan 2020 – Dec 2023</p>
+          </div>
+          <div class="did">
+            <ul>
+              <li>Built the serverless AWS APIs behind Savvy, an iOS app for the Japanese market.</li>
+              <li>Led its integration of OpenAI, LangChain and the ChatGPT Retrieval Plugin, and built its companion Discord bot.</li>
+              <li>Developed an in-house HRM system in Django REST Framework, Vue.js and PostgreSQL for employee attendance, leave and project management.</li>
+            </ul>
+            <p class="with">Python, Django REST Framework, Vue.js, PostgreSQL, AWS Lambda, API Gateway, S3, DynamoDB, OpenAI, LangChain</p>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
 
+  <section class="skills wrap" id="skills">
+    <h2>Skills</h2>
+    <div class="split">
+      <div class="design">
+        <h3>System design</h3>
+        <p>I plan how the services, the data and the APIs fit together before I write the code.</p>
+        <dl>
+          <dt>Architecture</dt>
+          <dd>Microservices, event-driven and serverless systems</dd>
+          <dt>Database design</dt>
+          <dd>Data modeling, time-series data and SQL tuning</dd>
+          <dt>Data pipelines</dt>
+          <dd>Collecting, cleaning and aggregating on a schedule</dd>
+          <dt>APIs</dt>
+          <dd>REST APIs with authentication and role-based access</dd>
+        </dl>
+      </div>
+      <div class="groups">
+      <div class="group">
+        <h3>Backend</h3>
+        <ul>
+          <li><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/python.svg);--brand:#3776ab" aria-hidden="true"></i><span>Python</span></li>
+          <li><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/fastapi.svg);--brand:#009688" aria-hidden="true"></i><span>FastAPI</span></li>
+          <li><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/django.svg);--brand:#0c4b33" aria-hidden="true"></i><span>Django</span></li>
+          <li><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/django.svg);--brand:#a30000" aria-hidden="true"></i><span>Django REST</span></li>
+          <li><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/rabbitmq.svg);--brand:#ff6600" aria-hidden="true"></i><span>RabbitMQ</span></li>
+          <li><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/celery.svg);--brand:#37814a" aria-hidden="true"></i><span>Celery</span></li>
+        </ul>
+      </div>
+      <div class="group">
+        <h3>Data</h3>
+        <ul>
+          <li><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/postgresql.svg);--brand:#4169e1" aria-hidden="true"></i><span>PostgreSQL</span></li>
+          <li><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/clickhouse.svg);--brand:#d9a900" aria-hidden="true"></i><span>ClickHouse</span></li>
+          <li><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/mysql.svg);--brand:#4479a1" aria-hidden="true"></i><span>MySQL</span></li>
+          <li><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/amazondynamodb.svg);--brand:#4053d6" aria-hidden="true"></i><span>DynamoDB</span></li>
+          <li><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/redis.svg);--brand:#e63a2e" aria-hidden="true"></i><span>Redis</span></li>
+          <li><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/amazons3.svg);--brand:#569a31" aria-hidden="true"></i><span>Amazon S3</span></li>
+        </ul>
+      </div>
+      <div class="group">
+        <h3>Cloud and DevOps</h3>
+        <ul>
+          <li><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/amazonwebservices.svg);--brand:#232f3e" aria-hidden="true"></i><span>AWS</span></li>
+          <li><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/awslambda.svg);--brand:#e88b00" aria-hidden="true"></i><span>Lambda</span></li>
+          <li><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/amazonapigateway.svg);--brand:#d93a72" aria-hidden="true"></i><span>API Gateway</span></li>
+          <li><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/docker.svg);--brand:#2496ed" aria-hidden="true"></i><span>Docker</span></li>
+          <li><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/githubactions.svg);--brand:#2088ff" aria-hidden="true"></i><span>GitHub Actions</span></li>
+          <li><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/grafana.svg);--brand:#f46800" aria-hidden="true"></i><span>Grafana</span></li>
+        </ul>
+      </div>
+      <div class="group">
+        <h3>Mobile and frontend</h3>
+        <ul>
+          <li><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/flutter.svg);--brand:#02569b" aria-hidden="true"></i><span>Flutter</span></li>
+          <li><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/firebase.svg);--brand:#dd2c00" aria-hidden="true"></i><span>Firebase FCM</span></li>
+          <li><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/googleplay.svg);--brand:#01875f" aria-hidden="true"></i><span>Google Play</span></li>
+          <li><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/appstore.svg);--brand:#0d96f6" aria-hidden="true"></i><span>App Store</span></li>
+          <li><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/javascript.svg);--brand:#c9a800" aria-hidden="true"></i><span>JavaScript</span></li>
+          <li><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/vuedotjs.svg);--brand:#35a673" aria-hidden="true"></i><span>Vue.js</span></li>
+          <li><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/react.svg);--brand:#149eca" aria-hidden="true"></i><span>React <small>working knowledge</small></span></li>
+        </ul>
+      </div>
+      <div class="group">
+        <h3>AI and teamwork</h3>
+        <ul>
+          <li><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/openai.svg);--brand:#412991" aria-hidden="true"></i><span>OpenAI API</span></li>
+          <li><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/langchain.svg);--brand:#1c3c3c" aria-hidden="true"></i><span>LangChain</span></li>
+          <li><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/claude.svg);--brand:#d97757" aria-hidden="true"></i><span>Claude Code</span></li>
+          <li><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/git.svg);--brand:#f05032" aria-hidden="true"></i><span>Git</span></li>
+          <li><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/jira.svg);--brand:#0052cc" aria-hidden="true"></i><span>Jira</span></li>
+        </ul>
+      </div>
+      </div>
+    </div>
+  </section>
 
+  <section class="contact" id="contact">
+    <div class="wrap">
+      <div>
+        <h2>Let’s build something that holds up.</h2>
+        <p>Tell me about your project, team or open role.</p>
+      </div>
+      <ul>
+        <li><a href="mailto:marufseng@gmail.com"><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/gmail.svg)" aria-hidden="true"></i>marufseng@gmail.com</a><button type="button" id="copy">Copy</button></li>
+        <li><a href="https://www.linkedin.com/in/marufseng/"><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/linkedin.svg)" aria-hidden="true"></i>linkedin.com/in/marufseng</a></li>
+        <li><a href="https://github.com/marufswe"><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/github.svg)" aria-hidden="true"></i>github.com/marufswe</a></li>
+      </ul>
+    </div>
+  </section>
+</main>
 
-
-						<br>
-						<li class="timeline-heading text-center animate-box">
-							<div style="margin-top: 40px"><h3>Teaching Experience</h3></div>
-						</li>
-						<li class="timeline-inverted animate-box">
-							<div class="timeline-badge"><i class="icon-suitcase"></i></div>
-							<div class="timeline-panel">
-								<div class="timeline-heading">
-									<h3 class="timeline-title">Senior Python Trainer</h3>
-<!--									<span class="company">Company Name - 2013 - 2015</span>-->
-										<span class="company">
-												<a href="https://www.peoplentech.com.bd/" target="_blank" rel="noopener noreferrer">
-													PeopleNTech Institute.
-												</a> (Jan 2023 - Present)
-										</span>
-								</div>
-								<div class="timeline-body">
-									<ul>
-										<li>Conducted comprehensive training sessions on Python and Django for over 100 students.</li>
-										<li>Developed and delivered course content, including coding exercises, assignments, and projects.</li>
-										<li>Provided one-on-one mentorship and guidance, helping students to understand complex concepts.</li>
-										<li>Received positive feedback from students for effective teaching methods and course structure.</li>
-									</ul>
-								</div>
-							</div>
-						</li>
-
-
-
-
-						<br>
-						<li class="timeline-heading text-center animate-box">
-							<div style="margin-top: 40px"><h3>Education</h3></div>
-						</li>
-
-						<li class="animate-box timeline-unverted">
-							<div class="timeline-badge"><i class="icon-graduation-cap"></i></div>
-							<div class="timeline-panel">
-								<div class="timeline-heading">
-									<h3 class="timeline-title">Bachelor of Software Engineering</h3>
-									<span class="company">Daffodil International University - 2019</span>
-								</div>
-								<div class="timeline-body">
-<!--									<p>Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live the blind texts.</p>-->
-								</div>
-							</div>
-						</li>
-
-						<li class="timeline-inverted animate-box">
-							<div class="timeline-badge"><i class="icon-graduation-cap"></i></div>
-							<div class="timeline-panel">
-								<div class="timeline-heading">
-									<h3 class="timeline-title">Higher Secondary School Certificate</h3>
-									<span class="company">Shahid Bulbul Government College - 2014</span>
-								</div>
-								<div class="timeline-body">
-<!--									<p>Far far away, behind the word mountains, they live in Bookmarksgrove right at the coast of the Semantics, a large language ocean.</p>-->
-								</div>
-							</div>
-						</li>
-			    	</ul>
-				</div>
-			</div>
-		</div>
-	</div>
-
-
-	<div id="fh5co-features" class="animate-box">
-		<div class="container">
-			<div class="services-padding">
-				<div class="row">
-					<div class="col-md-8 col-md-offset-2 text-center fh5co-heading">
-						<h2>My Expertise</h2>
-					</div>
-				</div>
-				<div class="row">
-					<div class="col-md-4 text-center">
-						<div class="feature-left">
-							<span class="icon">
-<!--								<i class="icon-paintbrush"></i>-->
-								<i class="icon-code"></i>
-
-							</span>
-							<div class="feature-copy">
-								<h3>Backend Development</h3>
-								<p>Expertise in Python, Django, DRF, and FastAPI for building robust and scalable solutions.</p>
-							</div>
-						</div>
-					</div>
-
-					<div class="col-md-4 text-center">
-						<div class="feature-left">
-							<span class="icon">
-								<i class="icon-monitor"></i>
-							</span>
-							<div class="feature-copy">
-								<h3>Frontend Development</h3>
-    							<p>Proficiency in JavaScript, Vue, and React (Moderate) for creating interactive user interfaces.</p>
-							</div>
-						</div>
-
-					</div>
-					<div class="col-md-4 text-center">
-						<div class="feature-left">
-							<span class="icon">
-								<i class="icon-database"></i>
-							</span>
-							<div class="feature-copy">
-								<h3>Database Management</h3>
-    							<p>Experience with MySQL, PostgreSQL, and DynamoDB for efficient database design and management.</p>
-							</div>
-						</div>
-					</div>
-				</div>
-
-
-				<div class="row">
-					<div class="col-md-4 text-center">
-
-						<div class="feature-left">
-							<span class="icon">
-								<i class="icon-cloud"></i>
-							</span>
-							<div class="feature-copy">
-								 <h3>DevOps & Cloud Solutions</h3>
-								 <p>Docker, AWS, and Serverless architecture for seamless deployment and task automation.</p>
-							</div>
-						</div>
-
-					</div>
-
-					<div class="col-md-4 text-center">
-						<div class="feature-left">
-							<span class="icon">
-								<i class="icon-briefcase"></i>
-							</span>
-							<div class="feature-copy">
-								<h3>Project Management</h3>
-    							<p>Agile/Scrum methodology and tools like Jira and Trello for effective project leadership.</p>
-							</div>
-						</div>
-
-					</div>
-					<div class="col-md-4 text-center">
-						<div class="feature-left">
-							<span class="icon">
-								<i class="icon-layers"></i>
-							</span>
-							<div class="feature-copy">
-								<h3>System Design & Integration</h3>
-								<p>Designing scalable systems and integrating modern technologies like OpenAI and ChatGPT.</p>
-							</div>
-						</div>
-					</div>
-				</div>
-			</div>
-		</div>
-	</div>
-
-<!--	<div id="fh5co-skills" class="animate-box">-->
-<!--		<div class="container">-->
-<!--			<div class="row">-->
-<!--				<div class="col-md-8 col-md-offset-2 text-center fh5co-heading">-->
-<!--					<h2>Skills</h2>-->
-<!--				</div>-->
-<!--			</div>-->
-<!--			<div class="row row-pb-md">-->
-<!--				<div class="col-md-3 col-sm-6 col-xs-12 text-center">-->
-<!--					<div class="chart" data-percent="95"><span><strong>HTML5</strong>95%</span></div>-->
-<!--				</div>-->
-<!--				<div class="col-md-3 col-sm-6 col-xs-12 text-center">-->
-<!--					<div class="chart" data-percent="93"><span><strong>CSS3</strong>93%</span></div>-->
-<!--				</div>-->
-<!--				<div class="col-md-3 col-sm-6 col-xs-12 text-center">-->
-<!--					<div class="chart" data-percent="90"><span><strong>jQuery</strong>90%</span></div>-->
-<!--				</div>-->
-
-<!--				<div class="col-md-3 col-sm-6 col-xs-12 text-center">-->
-<!--					<div class="chart" data-percent="89"><span><strong>PHP</strong>89%</span></div>-->
-<!--				</div>-->
-<!--				<div class="col-md-3 col-sm-6 col-xs-12 text-center">-->
-<!--					<div class="chart" data-percent="85"><span><strong>MySQL</strong>85%</span></div>-->
-<!--				</div>-->
-<!--				<div class="col-md-3 col-sm-6 col-xs-12 text-center">-->
-<!--					<div class="chart" data-percent="90"><span><strong>AngularJS</strong>90%</span></div>-->
-<!--				</div>-->
-<!--				<div class="col-md-3 col-sm-6 col-xs-12 text-center">-->
-<!--					<div class="chart" data-percent="85"><span><strong>Ruby</strong>85%</span></div>-->
-<!--				</div>-->
-<!--				<div class="col-md-3 col-sm-6 col-xs-12 text-center">-->
-<!--					<div class="chart" data-percent="90"><span><strong>Java</strong>90%</span></div>-->
-<!--				</div>-->
-<!--			</div>-->
-<!--			<div class="row">-->
-<!--				<div class="col-md-6">-->
-<!--					<div class="progress-wrap">-->
-<!--						<h3><span class="name-left">HTML5/CSS3</span><span class="value-right">95%</span></h3>-->
-<!--						<div class="progress">-->
-<!--						  <div class="progress-bar progress-bar-1 progress-bar-striped active" role="progressbar"-->
-<!--						  aria-valuenow="90" aria-valuemin="0" aria-valuemax="100" style="width:90%">-->
-<!--						  </div>-->
-<!--						</div>-->
-<!--					</div>-->
-<!--					<div class="progress-wrap">-->
-<!--						<h3><span class="name-left">WordPress</span><span class="value-right">90%</span></h3>-->
-<!--						<div class="progress">-->
-<!--						  <div class="progress-bar progress-bar-2 progress-bar-striped active" role="progressbar"-->
-<!--						  aria-valuenow="90" aria-valuemin="0" aria-valuemax="100" style="width:90%">-->
-<!--						  </div>-->
-<!--						</div>-->
-<!--					</div>-->
-<!--					<div class="progress-wrap">-->
-<!--						<h3><span class="name-left">PHP</span><span class="value-right">80%</span></h3>-->
-<!--						<div class="progress">-->
-<!--						  <div class="progress-bar progress-bar-3 progress-bar-striped active" role="progressbar"-->
-<!--						  aria-valuenow="80" aria-valuemin="0" aria-valuemax="100" style="width:80%">-->
-<!--						  </div>-->
-<!--						</div>-->
-<!--					</div>-->
-<!--					<div class="progress-wrap">-->
-<!--						<h3><span class="name-left">Java</span><span class="value-right">85%</span></h3>-->
-<!--						<div class="progress">-->
-<!--						  <div class="progress-bar progress-bar-4 progress-bar-striped active" role="progressbar"-->
-<!--						  aria-valuenow="85" aria-valuemin="0" aria-valuemax="100" style="width:85%">-->
-<!--						  </div>-->
-<!--						</div>-->
-<!--					</div>-->
-<!--				</div>-->
-<!--				<div class="col-md-6">-->
-<!--					<div class="progress-wrap">-->
-<!--						<h3><span class="name-left">Design</span><span class="value-right">100%</span></h3>-->
-<!--						<div class="progress">-->
-<!--						  <div class="progress-bar progress-bar-5 progress-bar-striped active" role="progressbar"-->
-<!--						  aria-valuenow="100" aria-valuemin="0" aria-valuemax="100" style="width:100%">-->
-<!--						  </div>-->
-<!--						</div>-->
-<!--					</div>-->
-<!--					<div class="progress-wrap">-->
-<!--						<h3><span class="name-left">Ruby</span><span class="value-right">70%</span></h3>-->
-<!--						<div class="progress">-->
-<!--						  <div class="progress-bar progress-bar-striped active" role="progressbar"-->
-<!--						  aria-valuenow="70" aria-valuemin="0" aria-valuemax="100" style="width:70%">-->
-<!--						  </div>-->
-<!--						</div>-->
-<!--					</div>-->
-<!--					<div class="progress-wrap">-->
-<!--						<h3><span class="name-left">Python</span><span class="value-right">85%</span></h3>-->
-<!--						<div class="progress">-->
-<!--						  <div class="progress-bar progress-bar-1 progress-bar-striped active" role="progressbar"-->
-<!--						  aria-valuenow="85" aria-valuemin="0" aria-valuemax="100" style="width:85%">-->
-<!--						  </div>-->
-<!--						</div>-->
-<!--					</div>-->
-<!--					<div class="progress-wrap">-->
-<!--						<h3><span class="name-left">jQuery</span><span class="value-right">75%</span></h3>-->
-<!--						<div class="progress">-->
-<!--						  <div class="progress-bar progress-bar-3 progress-bar-striped active" role="progressbar"-->
-<!--						  aria-valuenow="75" aria-valuemin="0" aria-valuemax="100" style="width:75%">-->
-<!--						  </div>-->
-<!--						</div>-->
-<!--					</div>-->
-<!--				</div>-->
-<!--			</div>-->
-<!--		</div>-->
-<!--	</div>-->
-
-<!--	<div id="fh5co-work" class="fh5co-bg-dark">-->
-<!--		<div class="container">-->
-<!--			<div class="row animate-box">-->
-<!--				<div class="col-md-8 col-md-offset-2 text-center fh5co-heading">-->
-<!--					<h2>Work</h2>-->
-<!--				</div>-->
-<!--			</div>-->
-<!--			<div class="row">-->
-<!--				<div class="col-md-3 text-center col-padding animate-box">-->
-<!--					<a href="#" class="work" style="background-image: url(images/portfolio-1.jpg);">-->
-<!--						<div class="desc">-->
-<!--							<h3>Project Name</h3>-->
-<!--							<span>Illustration</span>-->
-<!--						</div>-->
-<!--					</a>-->
-<!--				</div>-->
-<!--				<div class="col-md-3 text-center col-padding animate-box">-->
-<!--					<a href="#" class="work" style="background-image: url(images/portfolio-2.jpg);">-->
-<!--						<div class="desc">-->
-<!--							<h3>Project Name</h3>-->
-<!--							<span>Brading</span>-->
-<!--						</div>-->
-<!--					</a>-->
-<!--				</div>-->
-<!--				<div class="col-md-3 text-center col-padding animate-box">-->
-<!--					<a href="#" class="work" style="background-image: url(images/portfolio-3.jpg);">-->
-<!--						<div class="desc">-->
-<!--							<h3>Project Name</h3>-->
-<!--							<span>Illustration</span>-->
-<!--						</div>-->
-<!--					</a>-->
-<!--				</div>-->
-<!--				<div class="col-md-3 text-center col-padding animate-box">-->
-<!--					<a href="#" class="work" style="background-image: url(images/portfolio-4.jpg);">-->
-<!--						<div class="desc">-->
-<!--							<h3>Project Name</h3>-->
-<!--							<span>Design</span>-->
-<!--						</div>-->
-<!--					</a>-->
-<!--				</div>-->
-<!--				<div class="col-md-3 text-center col-padding animate-box">-->
-<!--					<a href="#" class="work" style="background-image: url(images/portfolio-5.jpg);">-->
-<!--						<div class="desc">-->
-<!--							<h3>Project Name</h3>-->
-<!--							<span>Website</span>-->
-<!--						</div>-->
-<!--					</a>-->
-<!--				</div>-->
-<!--				<div class="col-md-3 text-center col-padding animate-box">-->
-<!--					<a href="#" class="work" style="background-image: url(images/portfolio-6.jpg);">-->
-<!--						<div class="desc">-->
-<!--							<h3>Project Name</h3>-->
-<!--							<span>Illustration</span>-->
-<!--						</div>-->
-<!--					</a>-->
-<!--				</div>-->
-<!--				<div class="col-md-3 text-center col-padding animate-box">-->
-<!--					<a href="#" class="work" style="background-image: url(images/portfolio-7.jpg);">-->
-<!--						<div class="desc">-->
-<!--							<h3>Project Name</h3>-->
-<!--							<span>Brading</span>-->
-<!--						</div>-->
-<!--					</a>-->
-<!--				</div>-->
-<!--				<div class="col-md-3 text-center col-padding animate-box">-->
-<!--					<a href="#" class="work" style="background-image: url(images/portfolio-8.jpg);">-->
-<!--						<div class="desc">-->
-<!--							<h3>Project Name</h3>-->
-<!--							<span>Illustration</span>-->
-<!--						</div>-->
-<!--					</a>-->
-<!--				</div>-->
-<!--			</div>-->
-<!--		</div>-->
-<!--	</div>-->
-
-<!--	<div id="fh5co-blog">-->
-<!--		<div class="container">-->
-<!--			<div class="row animate-box">-->
-<!--				<div class="col-md-8 col-md-offset-2 text-center fh5co-heading">-->
-<!--					<h2>Post on Medium</h2>-->
-<!--					<p>Dignissimos asperiores vitae velit veniam totam fuga molestias accusamus alias autem provident. Odit ab aliquam dolor eius.</p>-->
-<!--				</div>-->
-<!--			</div>-->
-<!--			<div class="row">-->
-<!--				<div class="col-md-4">-->
-<!--					<div class="fh5co-blog animate-box">-->
-<!--						<a href="#" class="blog-bg" style="background-image: url(images/portfolio-1.jpg);"></a>-->
-<!--						<div class="blog-text">-->
-<!--							<span class="posted_on">Mar. 15th 2016</span>-->
-<!--							<h3><a href="#">Photoshoot On The Street</a></h3>-->
-<!--							<p>Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live the blind texts.</p>-->
-<!--							<ul class="stuff">-->
-<!--								<li><i class="icon-heart2"></i>249</li>-->
-<!--								<li><i class="icon-eye2"></i>308</li>-->
-<!--								<li><a href="#">Read More<i class="icon-arrow-right22"></i></a></li>-->
-<!--							</ul>-->
-<!--						</div> -->
-<!--					</div>-->
-<!--				</div>-->
-<!--				<div class="col-md-4">-->
-<!--					<div class="fh5co-blog animate-box">-->
-<!--						<a href="#" class="blog-bg" style="background-image: url(images/portfolio-2.jpg);"></a>-->
-<!--						<div class="blog-text">-->
-<!--							<span class="posted_on">Mar. 15th 2016</span>-->
-<!--							<h3><a href="#">Surfing at Philippines</a></h3>-->
-<!--							<p>Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live the blind texts.</p>-->
-<!--							<ul class="stuff">-->
-<!--								<li><i class="icon-heart2"></i>249</li>-->
-<!--								<li><i class="icon-eye2"></i>308</li>-->
-<!--								<li><a href="#">Read More<i class="icon-arrow-right22"></i></a></li>-->
-<!--							</ul>-->
-<!--						</div> -->
-<!--					</div>-->
-<!--				</div>-->
-<!--				<div class="col-md-4">-->
-<!--					<div class="fh5co-blog animate-box">-->
-<!--						<a href="#" class="blog-bg" style="background-image: url(images/portfolio-3.jpg);"></a>-->
-<!--						<div class="blog-text">-->
-<!--							<span class="posted_on">Mar. 15th 2016</span>-->
-<!--							<h3><a href="#">Capture Living On Uderwater</a></h3>-->
-<!--							<p>Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live the blind texts.</p>-->
-<!--							<ul class="stuff">-->
-<!--								<li><i class="icon-heart2"></i>249</li>-->
-<!--								<li><i class="icon-eye2"></i>308</li>-->
-<!--								<li><a href="#">Read More<i class="icon-arrow-right22"></i></a></li>-->
-<!--							</ul>-->
-<!--						</div> -->
-<!--					</div>-->
-<!--				</div>-->
-<!--			</div>-->
-<!--		</div>-->
-<!--	</div>-->
-<!--	-->
-
-		<div style="background-color: white; padding: 3px; border: 1px solid #ddd;"></div>
-
-
-	<div id="fh5co-started" class="fh5co-bg-dark">
-<!--	<div>-->
-		<div class="overlay"></div>
-		<div class="container">
-			<div class="row animate-box">
-				<div class="col-md-8 col-md-offset-2 text-center fh5co-heading">
-					<h2>Let’s Connect!</h2>
-					<p>I’m ready to contribute and help you achieve your goals. Let’s collaborate and create something exceptional, whether it’s for your next project, position, or partnership!</p>
-
-					<a href="images/maruf_cv.pdf" download="Maksudur Rahman Maruf CV" class="btn btn-default btn-lg">
-						Download CV
-					</a>
-				</div>
-			</div>
-		</div>
-	</div>
-
-<!--	<div id="fh5co-consult">-->
-<!--		<div class="video fh5co-video" style="background-image: url(images/cover_bg_1.jpg);">-->
-<!--			<div class="overlay"></div>-->
-<!--		</div>-->
-<!--		<div class="choose animate-box">-->
-<!--			<h2>Contact</h2>-->
-<!--			<form action="#">-->
-<!--				<div class="row form-group">-->
-<!--					<div class="col-md-6">-->
-<!--						<input type="text" id="fname" class="form-control" placeholder="Your firstname">-->
-<!--					</div>-->
-<!--				</div>-->
-<!--				<div class="row form-group">-->
-<!--					<div class="col-md-6">-->
-<!--						<input type="text" id="lname" class="form-control" placeholder="Your lastname">-->
-<!--					</div>-->
-<!--				</div>-->
-
-<!--				<div class="row form-group">-->
-<!--					<div class="col-md-12">-->
-<!--						<input type="text" id="email" class="form-control" placeholder="Your email address">-->
-<!--					</div>-->
-<!--				</div>-->
-
-<!--				<div class="row form-group">-->
-<!--					<div class="col-md-12">-->
-<!--						<input type="text" id="subject" class="form-control" placeholder="Your subject of this message">-->
-<!--					</div>-->
-<!--				</div>-->
-
-<!--				<div class="row form-group">-->
-<!--					<div class="col-md-12">-->
-<!--						<textarea name="message" id="message" cols="30" rows="10" class="form-control" placeholder="Say something about us"></textarea>-->
-<!--					</div>-->
-<!--				</div>-->
-<!--				<div class="form-group">-->
-<!--					<input type="submit" value="Send Message" class="btn btn-primary">-->
-<!--				</div>-->
-
-<!--			</form>	-->
-<!--		</div>-->
-<!--	</div>-->
-
-<!--	<div id="map" class="fh5co-map"></div>-->
-<!--	</div>-->
-	
-	<div id="fh5co-footer">
-		<div class="container">
-			<div class="row">
-				<div class="col-md-12">
-<!--					<p>&copy; 2024 Maruf. All Rights Reserved.</p>-->
-					<p>&copy; 2024 <a href="http://13.61.10.98/maruf/">Maruf</a>. All Rights Reserved.</p>
-				</div>
-			</div>
-		</div>
-	</div>
-
-	<div class="gototop js-top">
-		<a href="#" class="js-gotop"><i class="icon-arrow-up22"></i></a>
-	</div>
-	
-	<!-- jQuery -->
-	<script src="js/jquery.min.js"></script>
-	<!-- jQuery Easing -->
-	<script src="js/jquery.easing.1.3.js"></script>
-	<!-- Bootstrap -->
-	<script src="js/bootstrap.min.js"></script>
-	<!-- Waypoints -->
-	<script src="js/jquery.waypoints.min.js"></script>
-	<!-- Stellar Parallax -->
-	<script src="js/jquery.stellar.min.js"></script>
-	<!-- Easy PieChart -->
-	<script src="js/jquery.easypiechart.min.js"></script>
-	<!-- Google Map -->
-	<script src="https://maps.googleapis.com/maps/api/js?key=AIzaSyCefOgb1ZWqYtj7raVSmN4PL2WkTrc-KyA&sensor=false"></script>
-	<script src="js/google_map.js"></script>
-	
-	<!-- Main -->
-	<script src="js/main.js"></script>
-
-	</body>
+<footer>
+  <div class="wrap">
+    <p>© 2027 Maksudur Rahman Maruf</p>
+    <a href="#top" aria-label="Back to top"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5.5 11.5L12 5l6.5 6.5"/></svg></a>
+  </div>
+</footer>
+<script src="script.js" defer></script>
+</body>
 </html>
-
