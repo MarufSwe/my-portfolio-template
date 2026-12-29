@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Maksudur Rahman Maruf | Senior Software Engineer</title>
 <meta name="description" content="Senior software engineer in Dhaka with 7 years of experience in fintech, ERP, mobile apps and AI, designing and building backend systems, databases and cloud services.">
-<meta name="theme-color" content="#0f1a33">
+<meta name="theme-color" content="#ffffff">
 <link rel="canonical" href="https://maruf-portfolio.onrender.com/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://maruf-portfolio.onrender.com/">
@@ -16,7 +16,7 @@
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=PT+Serif:wght@400;700&family=Rufina:wght@700&display=swap">
 <link rel="stylesheet" href="style.css">
 <script>
   // Runs before the first paint, so the page never flashes the wrong theme.
@@ -25,7 +25,7 @@
     let saved = null;
     try { saved = localStorage.getItem('theme'); } catch {}
     root.classList.add('js');
-    root.dataset.theme = saved || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+    root.dataset.theme = saved || 'light';
   }
 </script>
 <script type="application/ld+json">
@@ -49,93 +49,137 @@
 <header class="bar">
   <div class="wrap">
     <a class="brand" href="#top"><img src="assets/favicon.svg" alt="" width="34" height="34">Maruf</a>
-    <nav id="nav" aria-label="Main">
-      <a href="#about">About</a>
-      <a href="#services">What I do</a>
-      <a href="#work">Work</a>
-      <a href="#experience">Experience</a>
-      <a href="#skills">Skills</a>
-      <a class="cta" href="#contact">Contact</a>
+    <nav aria-label="Main">
+      <a href="#work"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.5"/></svg>Work</a>
+      <a href="#experience"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="7.5" width="18" height="12.5" rx="2"/><path d="M8.5 7.5V4.5h7v3M3 13h18"/></svg>Experience</a>
+      <a href="#skills"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l9 5-9 5-9-5zM3 12.5l9 5 9-5M3 16.8l9 5 9-5"/></svg>Skills</a>
+      <a href="#about"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 20.5c1-4 4-6 8-6s7 2 8 6"/></svg>About</a>
+      <a href="#contact"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3.5 7l8.500 6 8.500-6"/></svg>Contact</a>
     </nav>
     <button class="theme" type="button" aria-label="Dark mode" aria-pressed="false">
       <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg>
       <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.5 1.5M17.2 17.2l1.5 1.5M5.3 18.7l1.5-1.5M17.2 6.8l1.5-1.5"/></svg>
     </button>
-    <button class="menu" type="button" aria-expanded="false" aria-controls="nav" aria-label="Menu"><span></span><span></span></button>
   </div>
 </header>
 
 <main id="main">
   <section class="hero" id="top">
-    <div class="wrap opening">
-      <div class="intro">
-        <p class="hello">Hello, I’m</p>
-        <h1>Maksudur Rahman Maruf</h1>
-        <p class="lead">A senior software engineer with 7 years in fintech, ERP, mobile apps and AI. I design and build complete systems, from the database and APIs to the cloud and the app.</p>
-        <div class="actions">
-          <a class="button" href="#work">See my work</a>
-          <a class="button line" href="assets/Maksudur_Rahman_Maruf_CV.pdf" download>Download CV</a>
+    <div class="stage">
+      <div class="wrap opening">
+        <div class="intro">
+          <h1>Hello, I’m Maksudur Rahman Maruf.</h1>
+          <p class="lead">A senior software engineer with 7 years in fintech, ERP, mobile apps and AI. I design and build complete systems, from the database and APIs to the cloud and the app.</p>
+          <div class="actions">
+            <a class="button" href="#work">See my work</a>
+            <a class="more" href="assets/Maksudur_Rahman_Maruf_CV.pdf" download>Download CV <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v13M6 11.5l6 6 6-6M5 21h14"/></svg></a>
+          </div>
+          <p class="social">
+            <a href="mailto:marufseng@gmail.com"><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/gmail.svg)" aria-hidden="true"></i>marufseng@gmail.com</a>
+            <button class="copy" type="button" aria-label="Copy email address">Copy</button>
+            <a href="https://www.linkedin.com/in/marufseng/" rel="me"><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/linkedin.svg)" aria-hidden="true"></i>LinkedIn</a>
+            <a href="https://github.com/marufswe" rel="me"><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/github.svg)" aria-hidden="true"></i>GitHub</a>
+          </p>
         </div>
-        <p class="social">
-          <a href="mailto:marufseng@gmail.com"><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/gmail.svg)" aria-hidden="true"></i>marufseng@gmail.com</a>
-          <a href="https://www.linkedin.com/in/marufseng/" rel="me"><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/linkedin.svg)" aria-hidden="true"></i>LinkedIn</a>
-          <a href="https://github.com/marufswe" rel="me"><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/github.svg)" aria-hidden="true"></i>GitHub</a>
-        </p>
-      </div>
-      <div class="portrait">
-        <ul class="stack" aria-hidden="true">
-          <li><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/python.svg)" aria-hidden="true"></i></li>
-          <li><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/fastapi.svg)" aria-hidden="true"></i></li>
-          <li><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/amazonwebservices.svg)" aria-hidden="true"></i></li>
-          <li><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/docker.svg)" aria-hidden="true"></i></li>
-          <li><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/django.svg)" aria-hidden="true"></i></li>
-          <li><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/vuedotjs.svg)" aria-hidden="true"></i></li>
-          <li><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/flutter.svg)" aria-hidden="true"></i></li>
-          <li><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/firebase.svg)" aria-hidden="true"></i></li>
-          <li><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/postgresql.svg)" aria-hidden="true"></i></li>
-          <li><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/clickhouse.svg)" aria-hidden="true"></i></li>
-          <li><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/openai.svg)" aria-hidden="true"></i></li>
-          <li><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/langchain.svg)" aria-hidden="true"></i></li>
-          <li><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/redis.svg)" aria-hidden="true"></i></li>
-          <li><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/rabbitmq.svg)" aria-hidden="true"></i></li>
-          <li><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/grafana.svg)" aria-hidden="true"></i></li>
-        </ul>
-        <img src="assets/maruf-cutout.webp" width="1036" height="1156" alt="Maksudur Rahman Maruf in a navy suit and tie" fetchpriority="high">
+        <img class="portrait" src="assets/maruf-cutout.webp" width="1036" height="1156" alt="Maksudur Rahman Maruf in a navy suit and tie" fetchpriority="high">
       </div>
     </div>
-    <dl class="numbers wrap">
-      <div><dd>7 years</dd><dt>building software</dt></div>
-      <div><dd>25,000+</dd><dt>users on an ERP I helped build</dt></div>
-      <div><dd>7 people</dd><dt>in the team I led</dt></div>
-      <div><dd>Remote</dd><dt>work with teams in Japan, Vietnam and Singapore</dt></div>
-    </dl>
+    <div class="numbers">
+      <dl class="wrap">
+        <div><dd>7 years</dd><dt>building software</dt></div>
+        <div><dd>25,000+</dd><dt>users on an ERP I helped build</dt></div>
+        <div><dd>7 people</dd><dt>in the team I led</dt></div>
+        <div><dd>Remote</dd><dt>work with teams in Japan, Vietnam and Singapore</dt></div>
+      </dl>
+    </div>
   </section>
 
-  <section class="about wrap" id="about">
-    <h2>I build the app in your hand, and the part you only notice when it breaks.</h2>
-    <div class="story">
-      <p>I’m a software engineer from Dhaka, Bangladesh. For 7 years I have designed and built APIs, databases, data pipelines and cloud services. Python is my strongest language, and I pick up whatever else the product needs.</p>
-      <p>At Evoliq Tech I help design and build a large data analysis system, and help grow the team behind it. Before that I led a 7‑member team on an ERP at Esquire Technology, and spent four years at Cloud Production building for the Japanese market.</p>
-      <p>These days I work on mobile too. I built the BrainBridge app in Flutter and took it all the way to Google Play.</p>
+  <section class="work" id="work">
+    <div class="wrap">
+      <h2>Selected work</h2>
+      <div class="row">
+        <div>
+          <h3>Evoliq Tech</h3>
+          <p class="dates">Aug 2025 – Present</p>
+        </div>
+        <article class="card">
+          <div class="art chain" aria-hidden="true">
+          <span><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/fastapi.svg)" aria-hidden="true"></i></span><span><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/rabbitmq.svg)" aria-hidden="true"></i></span><span><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/clickhouse.svg)" aria-hidden="true"></i></span>
+          </div>
+          <h4>Data analysis system</h4>
+          <p>A time-driven system that analyzes millions of records. I’m part of the team that designs, builds and runs it.</p>
+          <p class="tech">Python, FastAPI, PostgreSQL, ClickHouse, Redis, RabbitMQ</p>
+        </article>
+        <article class="card">
+          <div class="art low" aria-hidden="true">
+          <svg class="phone" viewBox="0 0 220 210">
+            <rect class="body" x="6" y="6" width="208" height="300" rx="30"/>
+            <rect class="ink" x="30" y="42" width="90" height="10" rx="5"/><rect class="ink" x="30" y="62" width="140" height="10" rx="5"/>
+            <g class="option"><rect x="30" y="94" width="160" height="42" rx="12"/><circle cx="52" cy="115" r="8"/><path d="M74 115h70"/></g>
+            <g class="option right"><rect x="30" y="148" width="160" height="42" rx="12"/><circle cx="52" cy="169" r="8"/><path d="M74 169h86"/><path class="tick" d="M48 169l3 3.5 6-7"/></g>
+          </svg>
+          </div>
+          <h4>BrainBridge mobile app</h4>
+          <p>An exam-preparation app for SSC and BCS students, with bKash payments and push notifications.</p>
+          <p class="stores">
+            <a href="https://play.google.com/store/apps/details?id=tech.evoliq.brainbridge"><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/googleplay.svg)" aria-hidden="true"></i>Google Play</a>
+            <a href="https://apps.apple.com/app/id6851027697"><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/apple.svg)" aria-hidden="true"></i>App Store</a>
+          </p>
+          <p class="tech">Flutter, Firebase Cloud Messaging, REST APIs</p>
+        </article>
+      </div>
+      <div class="row">
+        <div>
+          <h3>Esquire Technology Ltd.</h3>
+          <p class="dates">Jan 2024 – Jul 2025</p>
+        </div>
+        <article class="card">
+          <div class="art low ledger" aria-hidden="true">
+          <dl><div><dt>Cash</dt><dd>320,000</dd></div><div><dt>Inventory</dt><dd>180,000</dd></div><div><dt>Total</dt><dd>500,000</dd></div></dl>
+          </div>
+          <h4>E-BIT ERP finance</h4>
+          <p>The accounting module that replaced Tally, in an ERP with 25,000+ users. I led the 7‑member team.</p>
+          <p class="tech">Python, Django REST Framework, PostgreSQL</p>
+        </article>
+        <article class="card">
+          <div class="art low papers" aria-hidden="true">
+          <span>PI</span><span>LC</span><span>CI</span><span>DC</span>
+          </div>
+          <h4>EsqPro commercial module</h4>
+          <p>Takes each export and import deal from proforma invoice and letter of credit to commercial invoice and delivery challan.</p>
+          <p class="tech">Python, Django REST Framework, PostgreSQL</p>
+        </article>
+      </div>
+      <div class="row">
+        <div>
+          <h3>Cloud Production Ltd.</h3>
+          <p class="dates">Jan 2020 – Dec 2023</p>
+        </div>
+        <article class="card">
+          <div class="art tiles" aria-hidden="true">
+          <span><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/apple.svg)" aria-hidden="true"></i></span><span><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/awslambda.svg)" aria-hidden="true"></i></span><span><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/amazondynamodb.svg)" aria-hidden="true"></i></span><span><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/openai.svg)" aria-hidden="true"></i></span><span><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/langchain.svg)" aria-hidden="true"></i></span><span><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/discord.svg)" aria-hidden="true"></i></span>
+          </div>
+          <h4>Savvy for Japan</h4>
+          <p>An iOS app for the Japanese market. I built its serverless APIs and Discord bot, and led its AI integration.</p>
+          <p class="tech">AWS Lambda, API Gateway, DynamoDB, OpenAI, LangChain</p>
+        </article>
+        <article class="card">
+          <div class="art modules" aria-hidden="true">
+          <span class="days"><i></i><i></i><i></i><i></i><i></i><i></i><i class="off"></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="off"></i><i></i></span><span class="bars"><i></i><i></i><i></i></span>
+          </div>
+          <h4>In-house HRM system</h4>
+          <p>One place for the company to manage employee attendance, leave and projects.</p>
+          <p class="tech">Django REST Framework, Vue.js, PostgreSQL</p>
+        </article>
+      </div>
+      <div class="next">
+        <div>
+          <h3>Your project could be next</h3>
+          <p>For your company, your startup or an idea you want to try.</p>
+        </div>
+        <a class="button" href="#contact">Start a conversation</a>
+      </div>
     </div>
-    <ul class="facts">
-      <li>
-        <svg viewBox="0 0 32 32" aria-hidden="true"><path class="hot" d="M16 29s10-8.6 10-16.4A10 10 0 0 0 6 12.6C6 20.4 16 29 16 29z"/><circle class="plain" cx="16" cy="12.8" r="3.6"/></svg>
-        <div><b>Based in Dhaka</b>Bangladesh, GMT+6</div>
-      </li>
-      <li>
-        <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M11.5 10V6.5h9V10"/><rect class="hot" x="3.5" y="10" width="25" height="17" rx="3"/><path d="M3.5 17.5h25M16 15.5v4"/></svg>
-        <div><b>Evoliq Tech</b>Senior Software Engineer</div>
-      </li>
-      <li>
-        <svg viewBox="0 0 32 32" aria-hidden="true"><circle class="hot" cx="16" cy="16" r="12.5"/><ellipse cx="16" cy="16" rx="5.5" ry="12.5"/><path d="M3.5 16h25"/></svg>
-        <div><b>Remote teams</b>Japan, Vietnam and Singapore</div>
-      </li>
-      <li>
-        <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M8 14.5v8c4 4 12 4 16 0v-8"/><path class="hot" d="M16 6L2.5 12.5 16 19l13.5-6.5z"/><path d="M29.5 12.5v8"/></svg>
-        <div><b>B.Sc. in Software Engineering</b>Daffodil International University</div>
-      </li>
-    </ul>
   </section>
 
   <section class="services" id="services">
@@ -166,219 +210,149 @@
     </div>
   </section>
 
-  <section class="work" id="work">
-    <div class="wrap">
-      <h2>Selected work</h2>
-      <div class="grid">
-        <article class="card">
-          <div class="art chain" aria-hidden="true">
-          <span><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/fastapi.svg)" aria-hidden="true"></i></span><span><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/rabbitmq.svg)" aria-hidden="true"></i></span><span><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/clickhouse.svg)" aria-hidden="true"></i></span>
-          </div>
-          <p class="at">Evoliq Tech</p>
-          <h3>Data analysis system</h3>
-          <p>A time-driven system that analyzes millions of records. I’m part of the team that designs, builds and runs it.</p>
-          <p class="tech">Python, FastAPI, PostgreSQL, ClickHouse, Redis, RabbitMQ</p>
-        </article>
-
-        <article class="card">
-          <div class="art low" aria-hidden="true">
-          <svg class="phone" viewBox="0 0 220 210">
-            <rect class="body" x="6" y="6" width="208" height="300" rx="30"/>
-            <rect class="ink" x="30" y="42" width="90" height="10" rx="5"/><rect class="ink" x="30" y="62" width="140" height="10" rx="5"/>
-            <g class="option"><rect x="30" y="94" width="160" height="42" rx="12"/><circle cx="52" cy="115" r="8"/><path d="M74 115h70"/></g>
-            <g class="option right"><rect x="30" y="148" width="160" height="42" rx="12"/><circle cx="52" cy="169" r="8"/><path d="M74 169h86"/><path class="tick" d="M48 169l3 3.5 6-7"/></g>
-          </svg>
-          </div>
-          <p class="at">Evoliq Tech</p>
-          <h3>BrainBridge mobile app</h3>
-          <p>An exam-preparation app for SSC and BCS students, with bKash payments and push notifications.</p>
-          <p class="stores">
-            <a href="https://play.google.com/store/apps/details?id=tech.evoliq.brainbridge"><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/googleplay.svg)" aria-hidden="true"></i>Google Play</a>
-            <a href="https://apps.apple.com/app/id6851027697"><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/apple.svg)" aria-hidden="true"></i>App Store</a>
-          </p>
-          <p class="tech">Flutter, Firebase Cloud Messaging, REST APIs</p>
-        </article>
-
-        <article class="card">
-          <div class="art low ledger" aria-hidden="true">
-          <dl><div><dt>Cash</dt><dd>320,000</dd></div><div><dt>Inventory</dt><dd>180,000</dd></div><div><dt>Total</dt><dd>500,000</dd></div></dl>
-          </div>
-          <p class="at">Esquire Technology Ltd.</p>
-          <h3>E-BIT ERP finance</h3>
-          <p>The accounting module that replaced Tally, in an ERP with 25,000+ users. I led the 7‑member team.</p>
-          <p class="tech">Python, Django REST Framework, PostgreSQL</p>
-        </article>
-
-        <article class="card">
-          <div class="art low papers" aria-hidden="true">
-          <span>PI</span><span>LC</span><span>CI</span><span>DC</span>
-          </div>
-          <p class="at">Esquire Technology Ltd.</p>
-          <h3>EsqPro commercial module</h3>
-          <p>Takes each export and import deal from proforma invoice and letter of credit to commercial invoice and delivery challan.</p>
-          <p class="tech">Python, Django REST Framework, PostgreSQL</p>
-        </article>
-
-        <article class="card">
-          <div class="art tiles" aria-hidden="true">
-          <span><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/apple.svg)" aria-hidden="true"></i></span><span><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/awslambda.svg)" aria-hidden="true"></i></span><span><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/amazondynamodb.svg)" aria-hidden="true"></i></span><span><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/openai.svg)" aria-hidden="true"></i></span><span><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/langchain.svg)" aria-hidden="true"></i></span><span><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/discord.svg)" aria-hidden="true"></i></span>
-          </div>
-          <p class="at">Cloud Production Ltd.</p>
-          <h3>Savvy for Japan</h3>
-          <p>An iOS app for the Japanese market. I built its serverless APIs and Discord bot, and led its AI integration.</p>
-          <p class="tech">AWS Lambda, API Gateway, DynamoDB, OpenAI, LangChain</p>
-        </article>
-
-        <article class="card">
-          <div class="art modules" aria-hidden="true">
-          <span class="days"><i></i><i></i><i></i><i></i><i></i><i></i><i class="off"></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="off"></i><i></i></span><span class="bars"><i></i><i></i><i></i></span>
-          </div>
-          <p class="at">Cloud Production Ltd.</p>
-          <h3>In-house HRM system</h3>
-          <p>One place for the company to manage employee attendance, leave and projects.</p>
-          <p class="tech">Django REST Framework, Vue.js, PostgreSQL</p>
-        </article>
-      </div>
-      <div class="next">
-        <div>
-          <h3>Your project could be next</h3>
-          <p>For your company, your startup or an idea you want to try.</p>
-        </div>
-        <a class="button" href="#contact">Start a conversation</a>
-      </div>
-    </div>
-  </section>
-
   <section class="experience" id="experience">
     <div class="wrap">
       <h2>Experience</h2>
       <ol class="jobs">
         <li>
-          <div class="head">
-            <h3>Senior Software Engineer</h3>
-            <p class="company">Evoliq Tech</p>
-            <p class="dates">Aug 2025 – Present</p>
-          </div>
-          <div class="did">
-            <ul>
-              <li>Take part in the architecture, database design and data modeling of a multi-million record data analysis system, built from scratch.</li>
-              <li>Designed its time-series data pipeline, which collects, cleans and aggregates data on a schedule.</li>
-              <li>Build its FastAPI microservices and event-driven processing with RabbitMQ and Redis.</li>
-              <li>Tune the heaviest ClickHouse queries.</li>
-              <li>Take part in interviewing engineers and growing the team.</li>
-              <li>Built the BrainBridge mobile app and owned its store releases.</li>
-            </ul>
-            <p class="with">Python, FastAPI, PostgreSQL, ClickHouse, Redis, RabbitMQ, Flutter, Firebase Cloud Messaging</p>
-          </div>
+          <details open>
+            <summary>
+              <div>
+                <h3>Senior Software Engineer</h3>
+                <p class="company">Evoliq Tech</p>
+              </div>
+              <p class="dates">Aug 2025 – Present</p>
+              <span class="sign" aria-hidden="true"></span>
+            </summary>
+            <div class="did">
+              <ul>
+                <li>Take part in the architecture, database design and data modeling of a multi-million record data analysis system, built from scratch.</li>
+                <li>Designed its time-series data pipeline, which collects, cleans and aggregates data on a schedule.</li>
+                <li>Build its FastAPI microservices and event-driven processing with RabbitMQ and Redis.</li>
+                <li>Tune the heaviest ClickHouse queries.</li>
+                <li>Take part in interviewing engineers and growing the team.</li>
+                <li>Built the BrainBridge mobile app and owned its store releases.</li>
+              </ul>
+              <p class="with">Python, FastAPI, PostgreSQL, ClickHouse, Redis, RabbitMQ, Flutter, Firebase Cloud Messaging</p>
+            </div>
+          </details>
         </li>
         <li>
-          <div class="head">
-            <h3>Senior Software Engineer</h3>
-            <p class="company">Esquire Technology Ltd.</p>
-            <p class="dates">Jan 2024 – Jul 2025</p>
-          </div>
-          <div class="did">
-            <ul>
-              <li>Led a 7‑member team of developers and QA engineers, with code reviews and Agile delivery.</li>
-              <li>Built the ERP’s chart of accounts, vouchers and financial reports, with role-based access.</li>
-              <li>Built the commercial module of EsqPro for export and import.</li>
-            </ul>
-            <p class="with">Python, Django REST Framework, PostgreSQL</p>
-          </div>
+          <details>
+            <summary>
+              <div>
+                <h3>Senior Software Engineer</h3>
+                <p class="company">Esquire Technology Ltd.</p>
+              </div>
+              <p class="dates">Jan 2024 – Jul 2025</p>
+              <span class="sign" aria-hidden="true"></span>
+            </summary>
+            <div class="did">
+              <ul>
+                <li>Led a 7‑member team of developers and QA engineers, with code reviews and Agile delivery.</li>
+                <li>Built the ERP’s chart of accounts, vouchers and financial reports, with role-based access.</li>
+                <li>Built the commercial module of EsqPro for export and import.</li>
+              </ul>
+              <p class="with">Python, Django REST Framework, PostgreSQL</p>
+            </div>
+          </details>
         </li>
         <li>
-          <div class="head">
-            <h3>Software Engineer</h3>
-            <p class="company">Cloud Production Ltd.</p>
-            <p class="dates">Jan 2020 – Dec 2023</p>
-          </div>
-          <div class="did">
-            <ul>
-              <li>Built the serverless AWS APIs behind Savvy, an iOS app for the Japanese market.</li>
-              <li>Led its integration of OpenAI, LangChain and the ChatGPT Retrieval Plugin, and built its companion Discord bot.</li>
-              <li>Developed an in-house HRM system in Django REST Framework, Vue.js and PostgreSQL for employee attendance, leave and project management.</li>
-            </ul>
-            <p class="with">Python, Django REST Framework, Vue.js, PostgreSQL, AWS Lambda, API Gateway, S3, DynamoDB, OpenAI, LangChain</p>
-          </div>
+          <details>
+            <summary>
+              <div>
+                <h3>Software Engineer</h3>
+                <p class="company">Cloud Production Ltd.</p>
+              </div>
+              <p class="dates">Jan 2020 – Dec 2023</p>
+              <span class="sign" aria-hidden="true"></span>
+            </summary>
+            <div class="did">
+              <ul>
+                <li>Built the serverless AWS APIs behind Savvy, an iOS app for the Japanese market.</li>
+                <li>Led its integration of OpenAI, LangChain and the ChatGPT Retrieval Plugin, and built its companion Discord bot.</li>
+                <li>Developed an in-house HRM system in Django REST Framework, Vue.js and PostgreSQL for employee attendance, leave and project management.</li>
+              </ul>
+              <p class="with">Python, Django REST Framework, Vue.js, PostgreSQL, AWS Lambda, API Gateway, S3, DynamoDB, OpenAI, LangChain</p>
+            </div>
+          </details>
         </li>
       </ol>
     </div>
   </section>
 
-  <section class="skills wrap" id="skills">
+  <section class="skills" id="skills">
+    <div class="wrap">
     <h2>Skills</h2>
-    <div class="split">
-      <div class="design">
-        <h3>System design</h3>
-        <p>I plan how the services, the data and the APIs fit together before I write the code.</p>
-        <dl>
-          <dt>Architecture</dt>
-          <dd>Microservices, event-driven and serverless systems</dd>
-          <dt>Database design</dt>
-          <dd>Data modeling, time-series data and SQL tuning</dd>
-          <dt>Data pipelines</dt>
-          <dd>Collecting, cleaning and aggregating on a schedule</dd>
-          <dt>APIs</dt>
-          <dd>REST APIs with authentication and role-based access</dd>
-        </dl>
+      <div class="skillset">
+        <div class="lead-skill">
+          <h3>System design</h3>
+          <p>I plan how the services, the data and the APIs fit together before I write the code.</p>
+          <dl>
+            <div><dt>Architecture</dt><dd>Microservices, event-driven and serverless systems</dd></div>
+            <div><dt>Database design</dt><dd>Data modeling, time-series data and SQL tuning</dd></div>
+            <div><dt>Data pipelines</dt><dd>Collecting, cleaning and aggregating on a schedule</dd></div>
+            <div><dt>APIs</dt><dd>REST APIs with authentication and role-based access</dd></div>
+          </dl>
+        </div>
+        <div>
+          <h3>Backend</h3>
+          <p>Python, FastAPI, Django, Django REST, RabbitMQ, Celery</p>
+          <p class="logos" aria-hidden="true"><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/python.svg)"></i><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/fastapi.svg)"></i><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/django.svg)"></i><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/rabbitmq.svg)"></i><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/celery.svg)"></i></p>
+        </div>
+        <div>
+          <h3>Data</h3>
+          <p>PostgreSQL, ClickHouse, MySQL, DynamoDB, Redis, Amazon S3</p>
+          <p class="logos" aria-hidden="true"><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/postgresql.svg)"></i><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/clickhouse.svg)"></i><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/mysql.svg)"></i><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/amazondynamodb.svg)"></i><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/redis.svg)"></i><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/amazons3.svg)"></i></p>
+        </div>
+        <div>
+          <h3>Cloud and DevOps</h3>
+          <p>AWS, Lambda, API Gateway, Docker, GitHub Actions, Grafana</p>
+          <p class="logos" aria-hidden="true"><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/amazonwebservices.svg)"></i><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/awslambda.svg)"></i><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/amazonapigateway.svg)"></i><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/docker.svg)"></i><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/githubactions.svg)"></i><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/grafana.svg)"></i></p>
+        </div>
+        <div>
+          <h3>Mobile and frontend</h3>
+          <p>Flutter, Firebase FCM, Google Play, App Store, JavaScript, Vue.js, React (working knowledge)</p>
+          <p class="logos" aria-hidden="true"><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/flutter.svg)"></i><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/firebase.svg)"></i><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/googleplay.svg)"></i><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/appstore.svg)"></i><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/javascript.svg)"></i><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/vuedotjs.svg)"></i><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/react.svg)"></i></p>
+        </div>
+        <div>
+          <h3>AI and teamwork</h3>
+          <p>OpenAI API, LangChain, Claude Code, Git, Jira</p>
+          <p class="logos" aria-hidden="true"><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/openai.svg)"></i><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/langchain.svg)"></i><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/claude.svg)"></i><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/git.svg)"></i><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/jira.svg)"></i></p>
+        </div>
       </div>
-      <div class="groups">
-      <div class="group">
-        <h3>Backend</h3>
-        <ul>
-          <li><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/python.svg);--brand:#3776ab" aria-hidden="true"></i><span>Python</span></li>
-          <li><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/fastapi.svg);--brand:#009688" aria-hidden="true"></i><span>FastAPI</span></li>
-          <li><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/django.svg);--brand:#0c4b33" aria-hidden="true"></i><span>Django</span></li>
-          <li><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/django.svg);--brand:#a30000" aria-hidden="true"></i><span>Django REST</span></li>
-          <li><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/rabbitmq.svg);--brand:#ff6600" aria-hidden="true"></i><span>RabbitMQ</span></li>
-          <li><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/celery.svg);--brand:#37814a" aria-hidden="true"></i><span>Celery</span></li>
-        </ul>
+    </div>
+  </section>
+
+  <section class="about" id="about">
+    <div class="wrap">
+      <div>
+        <p class="label">About me</p>
+        <h2>I build the app in your hand, and the part you only notice when it breaks.</h2>
       </div>
-      <div class="group">
-        <h3>Data</h3>
-        <ul>
-          <li><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/postgresql.svg);--brand:#4169e1" aria-hidden="true"></i><span>PostgreSQL</span></li>
-          <li><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/clickhouse.svg);--brand:#d9a900" aria-hidden="true"></i><span>ClickHouse</span></li>
-          <li><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/mysql.svg);--brand:#4479a1" aria-hidden="true"></i><span>MySQL</span></li>
-          <li><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/amazondynamodb.svg);--brand:#4053d6" aria-hidden="true"></i><span>DynamoDB</span></li>
-          <li><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/redis.svg);--brand:#e63a2e" aria-hidden="true"></i><span>Redis</span></li>
-          <li><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/amazons3.svg);--brand:#569a31" aria-hidden="true"></i><span>Amazon S3</span></li>
-        </ul>
+      <div class="story">
+        <p>I’m a software engineer from Dhaka, Bangladesh. For 7 years I have designed and built APIs, databases, data pipelines and cloud services. Python is my strongest language, and I pick up whatever else the product needs.</p>
+        <p>At Evoliq Tech I help design and build a large data analysis system, and help grow the team behind it. Before that I led a 7‑member team on an ERP at Esquire Technology, and spent four years at Cloud Production building for the Japanese market.</p>
+        <p>These days I work on mobile too. I built the BrainBridge app in Flutter and took it all the way to Google Play.</p>
       </div>
-      <div class="group">
-        <h3>Cloud and DevOps</h3>
-        <ul>
-          <li><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/amazonwebservices.svg);--brand:#232f3e" aria-hidden="true"></i><span>AWS</span></li>
-          <li><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/awslambda.svg);--brand:#e88b00" aria-hidden="true"></i><span>Lambda</span></li>
-          <li><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/amazonapigateway.svg);--brand:#d93a72" aria-hidden="true"></i><span>API Gateway</span></li>
-          <li><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/docker.svg);--brand:#2496ed" aria-hidden="true"></i><span>Docker</span></li>
-          <li><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/githubactions.svg);--brand:#2088ff" aria-hidden="true"></i><span>GitHub Actions</span></li>
-          <li><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/grafana.svg);--brand:#f46800" aria-hidden="true"></i><span>Grafana</span></li>
-        </ul>
-      </div>
-      <div class="group">
-        <h3>Mobile and frontend</h3>
-        <ul>
-          <li><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/flutter.svg);--brand:#02569b" aria-hidden="true"></i><span>Flutter</span></li>
-          <li><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/firebase.svg);--brand:#dd2c00" aria-hidden="true"></i><span>Firebase FCM</span></li>
-          <li><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/googleplay.svg);--brand:#01875f" aria-hidden="true"></i><span>Google Play</span></li>
-          <li><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/appstore.svg);--brand:#0d96f6" aria-hidden="true"></i><span>App Store</span></li>
-          <li><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/javascript.svg);--brand:#c9a800" aria-hidden="true"></i><span>JavaScript</span></li>
-          <li><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/vuedotjs.svg);--brand:#35a673" aria-hidden="true"></i><span>Vue.js</span></li>
-          <li><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/react.svg);--brand:#149eca" aria-hidden="true"></i><span>React <small>working knowledge</small></span></li>
-        </ul>
-      </div>
-      <div class="group">
-        <h3>AI and teamwork</h3>
-        <ul>
-          <li><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/openai.svg);--brand:#412991" aria-hidden="true"></i><span>OpenAI API</span></li>
-          <li><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/langchain.svg);--brand:#1c3c3c" aria-hidden="true"></i><span>LangChain</span></li>
-          <li><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/claude.svg);--brand:#d97757" aria-hidden="true"></i><span>Claude Code</span></li>
-          <li><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/git.svg);--brand:#f05032" aria-hidden="true"></i><span>Git</span></li>
-          <li><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/jira.svg);--brand:#0052cc" aria-hidden="true"></i><span>Jira</span></li>
-        </ul>
-      </div>
-      </div>
+      <ul class="facts">
+        <li>
+          <svg viewBox="0 0 32 32" aria-hidden="true"><path class="hot" d="M16 29s10-8.6 10-16.4A10 10 0 0 0 6 12.6C6 20.4 16 29 16 29z"/><circle class="plain" cx="16" cy="12.8" r="3.6"/></svg>
+          <div><b>Based in Dhaka</b>Bangladesh, GMT+6</div>
+        </li>
+        <li>
+          <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M11.5 10V6.5h9V10"/><rect class="hot" x="3.5" y="10" width="25" height="17" rx="3"/><path d="M3.5 17.5h25M16 15.5v4"/></svg>
+          <div><b>Evoliq Tech</b>Senior Software Engineer</div>
+        </li>
+        <li>
+          <svg viewBox="0 0 32 32" aria-hidden="true"><circle class="hot" cx="16" cy="16" r="12.5"/><ellipse cx="16" cy="16" rx="5.5" ry="12.5"/><path d="M3.5 16h25"/></svg>
+          <div><b>Remote teams</b>Japan, Vietnam and Singapore</div>
+        </li>
+        <li>
+          <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M8 14.5v8c4 4 12 4 16 0v-8"/><path class="hot" d="M16 6L2.5 12.5 16 19l13.5-6.5z"/><path d="M29.5 12.5v8"/></svg>
+          <div><b>B.Sc. in Software Engineering</b>Daffodil International University</div>
+        </li>
+      </ul>
     </div>
   </section>
 
@@ -387,12 +361,25 @@
       <div>
         <h2>Let’s build something that holds up.</h2>
         <p>Tell me about your project, team or open role.</p>
+        <a class="button" href="mailto:marufseng@gmail.com">Email me</a>
       </div>
-      <ul>
-        <li><a href="mailto:marufseng@gmail.com"><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/gmail.svg)" aria-hidden="true"></i>marufseng@gmail.com</a><button type="button" id="copy">Copy</button></li>
-        <li><a href="https://www.linkedin.com/in/marufseng/"><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/linkedin.svg)" aria-hidden="true"></i>linkedin.com/in/marufseng</a></li>
-        <li><a href="https://github.com/marufswe"><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/github.svg)" aria-hidden="true"></i>github.com/marufswe</a></li>
-      </ul>
+      <div>
+        <h3>Contact</h3>
+        <ul>
+          <li><a href="mailto:marufseng@gmail.com"><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/gmail.svg)" aria-hidden="true"></i>marufseng@gmail.com</a><button class="copy" type="button" aria-label="Copy email address">Copy</button></li>
+          <li><a href="https://www.linkedin.com/in/marufseng/"><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/linkedin.svg)" aria-hidden="true"></i>LinkedIn</a></li>
+          <li><a href="https://github.com/marufswe"><i class="logo" style="--src:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/github.svg)" aria-hidden="true"></i>GitHub</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>On this page</h3>
+        <ul>
+          <li><a href="#work">Work</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#about">About</a></li>
+        </ul>
+      </div>
     </div>
   </section>
 </main>
@@ -400,7 +387,7 @@
 <footer>
   <div class="wrap">
     <p>© 2027 Maksudur Rahman Maruf</p>
-    <a href="#top" aria-label="Back to top"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5.5 11.5L12 5l6.5 6.5"/></svg></a>
+    <a class="up" href="#top" aria-label="Back to top"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5.5 11.5L12 5l6.5 6.5"/></svg></a>
   </div>
 </footer>
 <script src="script.js" defer></script>
